@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-12-11T18:38:04.976813+00:00",
+  "source_rows": 45181,
+  "output_rows": 45181,
+  "unique_variant_ids": 45181,
+  "missing_variants": 0,
+  "extra_variants": 0,
+  "groups": 1328,
+  "duplicate_variant_combinations": 0,
+  "source_groups_with_ambiguous_options": 152,
+  "standalone_variant_items": 4339,
+  "out_of_stock": 85,
+  "required_fields_validated": true,
+  "numeric_variant_urls_validated": true,
+  "source_sha256": "a9eb60082b6f205e3e2d643e7fc21ddb6c9637ab9589570d35b6045c4ccc7de9",
+  "source_columns": [
+    "additional_image_link",
+    "availability",
+    "brand",
+    "checkout_link_template",
+    "color",
+    "condition",
+    "description",
+    "id",
+    "identifier_exists",
+    "image_link",
+    "item_group_id",
+    "link",
+    "mpn",
+    "price",
+    "product_type",
+    "shipping_weight",
+    "title"
+  ],
+  "compressed_bytes": 4842176,
+  "samples": [
+    {
+      "item_id": "shopify_US_8015213461547_44455783596075",
+      "title": "SatinShield Magnetic Case for Samsung Galaxy Z Fold 8 - Purple",
+      "url": "https://www.avontic.com/products/satinshield-magnetic-case-samsung-galaxy-z-fold-8?variant=44455783596075&currency=USD&utm_source=chatgpt&utm_medium=product_feed&utm_campaign=catalog",
+      "image_url": "https://cdn.shopify.com/s/files/1/0168/9658/9888/files/satinshield-variant-purple_4e917686-23e6-44b1-a528-6fbede4a5eb2.png?v=1784723269",
+      "price": "54.99 USD",
+      "availability": "in_stock",
+      "group_id": "8015213461547",
+      "variant_dict": {
+        "color": "Purple"
+      }
+    },
+    {
+      "item_id": "shopify_US_7093567291435_40745346269227",
+      "title": "DefenderShieldX Pixel 7 Shockproof Phone Case - for Google 7 Pro Pink and Black",
+      "url": "https://www.avontic.com/products/for-google-pixel-7a-pixel-7-pro-case-military-grade-shockproof-non-slip-soft-silicone-airbag-bumper-for-google-pixel-7a-2023?variant=40745346269227&currency=USD&utm_source=chatgpt&utm_medium=product_feed&utm_campaign=catalog",
+      "image_url": "https://cdn.shopify.com/s/files/1/0168/9658/9888/products/S1c534f0821c94f60900ddeeeb1fa8cfam.jpg?v=1685143413",
+      "price": "44.95 USD",
+      "availability": "in_stock",
+      "group_id": "7093567291435",
+      "variant_dict": {
+        "color": "Pink and Black",
+        "model": "for Google 7 Pro"
+      }
+    },
+    {
+      "item_id": "shopify_US_7274783539243_41185197522987",
+      "title": "SportFlex Magnetic Silicone Loop Band for Apple Watch Series 12 (42/46mm) & Ultra 4 (49mm) - blue Series 12 42mm · Series 11 / 10 42mm · 41 / 40 / 38m",
+      "url": "https://www.avontic.com/products/sportflex-magnetic-silicone-loop-band-for-apple-watch-series-10?variant=41185197522987&currency=USD&utm_source=chatgpt&utm_medium=product_feed&utm_campaign=catalog",
+      "image_url": "https://cdn.shopify.com/s/files/1/0168/9658/9888/files/1-49mm-Series-10-42mm-46mm-Magnetic-strap-for-iWatch-9-8-7-6-5-4-se-45mm-44-41-40-38-Avontic-83856254.webp?v=1784756801",
+      "price": "44.99 USD",
+      "availability": "in_stock",
+      "group_id": "7274783539243",
+      "variant_dict": {
+        "color": "blue",
+        "size": "Series 12 42mm · Series 11 / 10 42mm · 41 / 40 / 38mm"
+      }
+    },
+    {
+      "item_id": "shopify_US_8106098950187_45350567542827",
+      "title": "FormaLift Flex Create — iPad Case + Stylus Bundle - Cream White iPad Pro 11-inch (M4, 2024)",
+      "url": "https://www.avontic.com/products/formalift-flex-create-ipad-bundle?variant=45350567542827&currency=USD&utm_source=chatgpt&utm_medium=product_feed&utm_campaign=catalog",
+      "image_url": "https://cdn.shopify.com/s/files/1/0168/9658/9888/files/avontic-flex-2-create-bundle.png?v=1789392970",
+      "price": "149.98 USD",
+      "availability": "in_stock",
+      "group_id": "8106098950187",
+      "variant_dict": {
+        "color": "Cream White",
+        "ipad model": "iPad Pro 11-inch (M4, 2024)"
+      }
+    },
+    {
+      "item_id": "shopify_US_7787950440491_42697744384043",
+      "title": "RhinoGuard ArmorPro Business-Grade Heavy-Duty iPad Case - Black / Green iPad Pro 11-inch 1st-4th Gen (2018-2022)",
+      "url": "https://www.avontic.com/products/shockproof-armor-stand-case-with-kickstand-hand-strap-for-ipad-mini-ipad-air-ipad-pro?variant=42697744384043&currency=USD&utm_source=chatgpt&utm_medium=product_feed&utm_campaign=catalog",
+      "image_url": "https://cdn.shopify.com/s/files/1/0168/9658/9888/files/Sd590a5c70c1447c396d9178942c93572M.webp?v=1772039839",
+      "price": "149.99 USD",
+      "availability": "in_stock",
+      "group_id": "7787950440491",
+      "variant_dict": {
+        "color": "Black / Green",
+        "size": "iPad Pro 11-inch 1st-4th Gen (2018-2022)"
+      }
+    }
+  ]
+}
