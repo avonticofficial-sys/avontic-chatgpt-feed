@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-12-18T21:12:46.411128+00:00",
+  "source_rows": 45115,
+  "output_rows": 45115,
+  "unique_variant_ids": 45115,
+  "missing_variants": 0,
+  "extra_variants": 0,
+  "groups": 1330,
+  "duplicate_variant_combinations": 0,
+  "source_groups_with_ambiguous_options": 152,
+  "standalone_variant_items": 4339,
+  "out_of_stock": 85,
+  "required_fields_validated": true,
+  "numeric_variant_urls_validated": true,
+  "source_sha256": "208944843190da2303c087f2e58d23b3dd0d97143e3e7c2172e89b644c4de7f3",
+  "source_columns": [
+    "additional_image_link",
+    "availability",
+    "brand",
+    "checkout_link_template",
+    "color",
+    "condition",
+    "description",
+    "id",
+    "identifier_exists",
+    "image_link",
+    "item_group_id",
+    "link",
+    "mpn",
+    "price",
+    "product_type",
+    "shipping_weight",
+    "title"
+  ],
+  "compressed_bytes": 4830182,
+  "samples": [
+    {
+      "item_id": "shopify_US_8015213461547_44455783596075",
+      "title": "SatinShield Magnetic Case for Samsung Galaxy Z Fold 8 - Purple",
+      "url": "https://www.avontic.com/products/satinshield-magnetic-case-samsung-galaxy-z-fold-8?variant=44455783596075&currency=USD&utm_source=chatgpt&utm_medium=product_feed&utm_campaign=catalog",
+      "image_url": "https://cdn.shopify.com/s/files/1/0168/9658/9888/files/satinshield-variant-purple_4e917686-23e6-44b1-a528-6fbede4a5eb2.png?v=1784723269",
+      "price": "54.99 USD",
+      "availability": "in_stock",
+      "group_id": "8015213461547",
+      "variant_dict": {
+        "color": "Purple"
+      }
+    },
+    {
+      "item_id": "shopify_US_7093567291435_40745346269227",
+      "title": "DefenderShieldX Pixel 7 Shockproof Phone Case - for Google 7 Pro Pink and Black",
+      "url": "https://www.avontic.com/products/for-google-pixel-7a-pixel-7-pro-case-military-grade-shockproof-non-slip-soft-silicone-airbag-bumper-for-google-pixel-7a-2023?variant=40745346269227&currency=USD&utm_source=chatgpt&utm_medium=product_feed&utm_campaign=catalog",
+      "image_url": "https://cdn.shopify.com/s/files/1/0168/9658/9888/products/S1c534f0821c94f60900ddeeeb1fa8cfam.jpg?v=1685143413",
+      "price": "44.95 USD",
+      "availability": "in_stock",
+      "group_id": "7093567291435",
+      "variant_dict": {
+        "color": "Pink and Black",
+        "model": "for Google 7 Pro"
+      }
+    },
+    {
+      "item_id": "shopify_US_7275790368811_41187928703019",
+      "title": "UltraShield IP68 Waterproof Shockproof Case for iPhone 16 – Maximum Protection for Your Device (Available for iPhone 12-15) - For iPhone 13 Mini Black",
+      "url": "https://www.avontic.com/products/ultrashield-ip68-waterproof-shockproof-case-for-iphone-16-maximum-protection-for-your-device-available-for-iphone-12-15?variant=41187928703019&currency=USD&utm_source=chatgpt&utm_medium=product_feed&utm_campaign=catalog",
+      "image_url": "https://cdn.shopify.com/s/files/1/0168/9658/9888/files/S35de3f335da44b96870beeb117c35fd5f.webp?v=1727621324",
+      "price": "49.99 USD",
+      "availability": "in_stock",
+      "group_id": "7275790368811",
+      "variant_dict": {
+        "color": "Black",
+        "model": "For iPhone 13 Mini"
+      }
+    },
+    {
+      "item_id": "shopify_US_8106100785195_45350583468075",
+      "title": "FormaLift Prism Create — iPad Case + Stylus Bundle - White and Blue iPad 10th Gen (10.9-inch, 2022)",
+      "url": "https://www.avontic.com/products/formalift-prism-create-ipad-bundle?variant=45350583468075&currency=USD&utm_source=chatgpt&utm_medium=product_feed&utm_campaign=catalog",
+      "image_url": "https://cdn.shopify.com/s/files/1/0168/9658/9888/files/prism-4-create-ipad-bundle.png?v=1789395963",
+      "price": "169.98 USD",
+      "availability": "in_stock",
+      "group_id": "8106100785195",
+      "variant_dict": {
+        "color": "White and Blue",
+        "ipad model": "iPad 10th Gen (10.9-inch, 2022)"
+      }
+    },
+    {
+      "item_id": "shopify_US_7787950440491_42697743171627",
+      "title": "RhinoGuard ArmorPro Business-Grade Heavy-Duty iPad Case - Purple / Mint Green iPad mini 6th/7th Gen",
+      "url": "https://www.avontic.com/products/shockproof-armor-stand-case-with-kickstand-hand-strap-for-ipad-mini-ipad-air-ipad-pro?variant=42697743171627&currency=USD&utm_source=chatgpt&utm_medium=product_feed&utm_campaign=catalog",
+      "image_url": "https://cdn.shopify.com/s/files/1/0168/9658/9888/files/S12f6003101cd4e7fa4bedf9177f62531a.webp?v=1772039839",
+      "price": "149.99 USD",
+      "availability": "in_stock",
+      "group_id": "7787950440491",
+      "variant_dict": {
+        "color": "Purple / Mint Green",
+        "size": "iPad mini 6th/7th Gen"
+      }
+    }
+  ]
+}
